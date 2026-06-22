@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="d81fb3a6378548e2845c2a2aad014481" Name="Diagram1" ZoomLevel="64">
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.City" Width="1.5" PointX="0.75" PointY="13.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.EdIzmer" Width="1.5" PointX="0.75" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.Postavshik" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.Proizvoditeli" Width="1.5" PointX="0.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.PunktVidachi" Width="1.5" PointX="3" PointY="13.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.Role" Width="1.5" PointX="0.75" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.StatusZakaza" Width="1.5" PointX="3" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.Tovar" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.TovarCategory" Width="1.5" PointX="0.75" PointY="10.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.User" Width="1.5" PointX="3" PointY="16.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="EgorSborshikovDemoExamModel.Zakaz" Width="1.5" PointX="5.25" PointY="1.375" IsExpanded="true" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_PunktVidachi_City" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Tovar_EdIzmer" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Tovar_Postavshik" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Tovar_Proizvoditeli" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Zakaz_PunktVidachi" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_User_Role" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Zakaz_StatusZakaza" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Tovar_TovarCategory" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Zakaz_Tovar" ManuallyRouted="false" />
+        <AssociationConnector Association="EgorSborshikovDemoExamModel.FK_Zakaz_User" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
